@@ -1,5 +1,6 @@
 ## TODO
-1. store comments in sqlite3
+1. store comments in sqlite3(1 day)
+1. using Stanford software python interface(1 day)
 1. find some new method for extracting information from papers
 1. build a python http server
 1. build a simple UI for this project
