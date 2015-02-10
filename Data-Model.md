@@ -1,7 +1,5 @@
 ## Tables
 
-***
-
 1. rawComments
     * rcomment id
     * raw comment content
