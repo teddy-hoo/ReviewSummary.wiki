@@ -1,18 +1,40 @@
 ## Tables
 
-1. rawComments
-    * rcomment id
-    * raw comment content
+1. comments
+    * id
     * merchant id
-1. cleanComments
-    * ccomment id
+    * raw comment content
     * clean comment content
-1. segments
+    * segmented comment
+    * posed comment
+    * merged nouns
+1. chunks
+    * id
     * comment id
-    * segmented comments
-1. poses
+    * chunks
+1. frequency
+    * id
+    * type(nouns, verbs)
+    * word
+    * frequency
+1. features
+    * id
     * comment id
-    * posed comments
+    * type(auto, retrieved)
+    * feature
+    * frequency
+1. descriptions
+    * id
+    * comment id
+    * type(auto, retrieved)
+    * description
+    * frequency
+1. UEs
+    * id
+    * comment id
+    * merchant id
+    * UE
+    * frequency
 1. merchants
     * merchant name
     * merchant id
